@@ -5,26 +5,9 @@
   color: #151515;
   text-align: left;
 
-  &__header {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.55fr);
-    align-items: end;
-    gap: 2rem;
-    margin-bottom: 2.5rem;
-
-    p {
-      grid-column: 2;
-      grid-row: 1;
-      color: #333;
-      font-size: 1rem;
-      line-height: 1.55;
-    }
-  }
-
   &__title {
-    grid-column: 1;
-    grid-row: 1;
     max-width: 9ch;
+    margin-bottom: 2.5rem;
     color: #151515;
     font-size: clamp(3.2rem, 8vw, 8rem);
     line-height: 0.87;
@@ -74,16 +57,6 @@
 @media (max-width: 900px) {
   .project {
     padding-inline: 1rem;
-
-    &__header {
-      grid-template-columns: 1fr;
-
-      p,
-      .project__title {
-        grid-column: 1;
-        grid-row: auto;
-      }
-    }
 
     &__item:nth-child(even) .laptop__preview {
       order: 0;

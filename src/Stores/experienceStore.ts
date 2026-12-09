@@ -5,15 +5,25 @@ import EsdeIcon from '../Assets/Icons/esde.webp';
 import BeteraIcon from '../Assets/Icons/betera.webp';
 import PavepoIcon from '../Assets/Icons/pavepo.webp';
 import InnowiseIcon from '../Assets/Icons/innowise-white.png';
+import MifortIcon from '../Assets/Icons/mifort.png';
 import StepIcon from '../Assets/Icons/step.webp';
 
 class WorkExperienceStore {
   experiences: ExperienceEntry[] = [
     {
+      id: 6,
+      company: 'Mifort',
+      position: 'experience.work.6.position',
+      duration: 'experience.currentPeriod',
+      description: 'experience.work.6.description',
+      icon: MifortIcon,
+      iconAlt: 'Mifort',
+    },
+    {
       id: 5,
       company: 'Innowise',
       position: 'experience.work.5.position',
-      duration: '06.2026 - Present',
+      duration: '06.2026 - 11.2026',
       description: 'experience.work.5.description',
       icon: InnowiseIcon,
       iconAlt: 'Innowise',

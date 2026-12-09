@@ -1,8 +1,8 @@
 {
   "header": {
-    "web": "FRONTEND &",
-    "developer": "SAP DEVELOPER",
-    "subtitle": "React i TypeScript dla mocnego interfejsu. SAP CAP i Cloud Foundry dla logiki enterprise.",
+    "web": "AI SOFTWARE",
+    "developer": "ENGINEER",
+    "subtitle": "AI engineering, przepływy pracy agentów i integracje API z TypeScript, React i Node.js.",
     "email": "danek200326@gmail.com"
   },
   "nav": {
@@ -16,29 +16,29 @@
     "scrollToTop": "Do góry"
   },
   "about": {
-    "title": "Frontend dla produktów enterprise",
-    "subtitle": "Frontend & SAP CAP Developer: React, TypeScript, SAP CAP, Cloud Foundry i czysta implementacja produktów korporacyjnych.",
-    "text1": "Mogę prowadzić część frontendową end-to-end: responsywny UI, state management, formularze, integracje API, i18n, deployment i wsparcie projektu. Mam doświadczenie z corporate websites, portalami, Telegram Mini Apps, platformami dokumentowymi i interfejsami dla usług cyfrowych/gamingowych.",
-    "text2": "Rozwijam się także w kierunku SAP: SAP CAP, SAP BTP i Cloud Foundry. Dzięki temu pasuję do ról łączących modern frontend z integracjami enterprise backend.",
+    "title": "AI Engineer",
+    "subtitle": "Tworzę aplikacje webowe i wykorzystuję AI do wdrażania funkcji, rozwijania istniejącego kodu i automatyzacji pracy.",
+    "text1": "Korzystam z OpenAI Codex i Claude Code do analizy kodu, planowania zmian, sprawdzania wygenerowanego kodu i debugowania. Konfiguruję instrukcje, kontekst i narzędzia agentów oraz sprawdzam ich działanie na praktycznych zadaniach.",
+    "text2": "Mam doświadczenie w tworzeniu interfejsów w React i TypeScript, integracji REST API oraz usług backendowych w SAP CAP i Node.js. Stworzyłem też grę wieloosobową Monopoly, od pomysłu i projektu ekonomii po wydanie.",
     "imageAlt": "Profesjonalny portret",
     "eyebrow": "Frontend + SAP CAP / Cloud Foundry",
     "metricsLabel": "Kluczowe metryki",
     "metrics": {
       "experience": {
         "value": "3+ lata",
-        "label": "praktyki frontendowej"
+        "label": "praktyki w tworzeniu oprogramowania"
       },
       "commercial": {
         "value": "25+ projektów",
-        "label": "komercyjnych, szkoleniowych i pet"
+        "label": "projekty komercyjne, edukacyjne i własne"
       },
       "stack": {
-        "value": "React + SAP",
-        "label": "frontend, CAP, BTP, Cloud Foundry"
+        "value": "React + Node.js",
+        "label": "TypeScript · REST API · SAP CAP"
       },
       "availability": {
         "value": "EU & CIS",
-        "label": "remote / hybrid / on-site"
+        "label": "zdalnie, hybrydowo lub stacjonarnie"
       }
     },
     "photoNote": {
@@ -47,8 +47,8 @@
     }
   },
   "contact": {
-    "title": "Otwarty na role Frontend lub SAP CAP.",
-    "subtitle": "Europe & CIS: remote, hybrid lub on-site. Szybko wchodzę w zespoły produktowe i enterprise.",
+    "title": "Szukam pracy w obszarze AI Engineering",
+    "subtitle": "Rozważam też stanowiska frontend i SAP CAP w UE i krajach WNP, w tym pracę zdalną.",
     "description": "Napisz bezpośrednio:",
     "formText": "Albo zostaw krótką wiadomość — odpowiem z CV, portfolio i szczegółami doświadczenia.",
     "name": "Twoje imię",
@@ -64,12 +64,12 @@
     "eyebrow": "Start a conversation",
     "points": {
       "role": {
-        "value": "Frontend / SAP CAP",
-        "label": "React, TypeScript, SAP CAP"
+        "value": "AI Engineering",
+        "label": "AI Agents · Workflow Automation · APIs"
       },
       "location": {
-        "value": "Europe & CIS",
-        "label": "remote, hybrid, on-site"
+        "value": "EU & CIS",
+        "label": "zdalnie, hybrydowo lub stacjonarnie"
       },
       "format": {
         "value": "Fast onboarding",
@@ -85,7 +85,6 @@
     "infoBadge": "Informacje o projekcie",
     "openSite": "otwórz stronę",
     "openRepo": "otwórz repozytorium",
-    "subtitle": "Najpierw projekty komercyjne i enterprise-like: corporate websites, portals, Telegram Mini Apps i UI platforms.",
     "nda": "NDA",
     "code": "Kod",
     "caseStudy": "Project case",
@@ -122,7 +121,11 @@
       },
       "5": {
         "position": "SAP Developer",
-        "description": "SAP Developer: enterprise applications na SAP BTP, SAP CAP i Cloud Foundry. Praca z CDS models, SAP HANA Cloud concepts, OData/REST services, business logic, SAP Fiori/SAPUI5 i role-based access."
+        "description": "Pracowałem z SAP CAP, Node.js i TypeScript na SAP BTP i Cloud Foundry, w tym z modelami CDS, usługami OData i REST, logiką biznesową, SAP Fiori / SAPUI5 i uprawnieniami opartymi na rolach."
+      },
+      "6": {
+        "position": "Generative AI Engineer",
+        "description": "Tworzę oprogramowanie z wykorzystaniem AI. Konfiguruję instrukcje, kontekst i narzędzia agentów oraz testuję wieloagentowe scenariusze analizy wymagań, planowania i wsparcia inżynierskiego. Korzystam z Codex i Claude Code przy wdrażaniu funkcji, debugowaniu, integracji API i weryfikacji wygenerowanych zmian."
       }
     },
     "education": {
@@ -139,8 +142,9 @@
         "position": "Bachelor — Software Engineering"
       }
     },
-    "subtitle": "3+ lata komercyjnego developmentu",
-    "educationPill": "Stopień licencjata"
+    "subtitle": "Tworzenie oprogramowania z AI, frontend i aplikacje SAP.",
+    "educationPill": "Stopień licencjata",
+    "currentPeriod": "12.2026 – obecnie"
   },
   "skills": {
     "title": "Stack i fokus pracy",
@@ -167,15 +171,14 @@
       "belarusian": "Bialoruski — Native speaker"
     },
     "eyebrow": "How I deliver work",
-    "subtitle": "Trzy obszary ważne dla roli: production frontend, SAP/backend foundation i języki do pracy międzynarodowej.",
+    "subtitle": "AI engineering, przepływy pracy agentów i frontend.",
     "frontend": "Frontend",
-    "sapbackend": "SAP",
     "delivery": "Delivery & collaboration",
     "descriptions": {
       "frontend": "React, TypeScript, SCSS, state management i responsywny UI dla production interfaces.",
-      "sapBackend": "SAP CAP, BTP, Cloud Foundry i backend foundation dla enterprise integrations.",
       "language": "Języki do pracy w międzynarodowym zespole i komunikacji z HR/klientami."
-    }
+    },
+    "aiengineering": "AI Engineering"
   },
   "footer": {
     "clue": "na górę",
@@ -235,7 +238,7 @@
   "businessProjects": {
     "monopoly": {
       "role": "Twórca · Product Lead · Lead Frontend Developer",
-      "description": "Monopoly to niezależna wieloosobowa gra ekonomiczna zbudowana jako Telegram Mini App. Projekt rozpoczął się jako moja praca dyplomowa, a następnie rozwinął się w działający produkt z prawdziwymi użytkownikami, rozgrywkami online, zarządzaną ekonomią, monetyzacją, analityką, wsparciem i własnym systemem administracyjnym. Projekt jest niezależny i nie jest przedstawiany jako oficjalny produkt właściciela znaku towarowego Monopoly.\n\nMoja rola:\n- stworzyłem pierwotną koncepcję produktu i pełną ścieżkę użytkownika;\n- pełniłem role Product Lead, Team Lead i Lead Frontend Developer;\n- zaprojektowałem zasady, tryby gry, strukturę pokoi, progresję i model ekonomiczny;\n- odpowiadałem za cały frontend oraz koordynację backendu i designu;\n- tworzyłem roadmapę, priorytety, zadania techniczne, wymagania API i zakres wydań;\n- analizowałem zachowanie graczy i wykorzystywałem dane do poprawy onboardingu, retencji i monetyzacji.\n\nProdukt i rozgrywka:\n- zbudowałem wyszukiwanie gier, tworzenie pokoi, matchmaking, zaproszenia i sesje wieloosobowe;\n- wdrożyłem planszę, przebieg tur, karty graczy, wydarzenia, akcje kontekstowe i scenariusze odzyskiwania meczu;\n- stworzyłem profile, statystyki, ekwipunek, znajomych, zadania, powiadomienia i oferty wymiany;\n- opracowałem sklep, marketplace między graczami, ogłoszenia, wymiany, skrzynki, klucze i funkcje VIP;\n- zaprojektowałem onboarding i interaktywny tutorial uczący złożonych zasad bezpośrednio na planszy.\n\nFrontend i środowisko Telegram:\n- zbudowałem kompletny responsywny klient dla Telegram WebView na iOS, Androidzie i desktopie;\n- dostosowałem rozbudowane informacje gry planszowej do małych ekranów i szerokich layoutów;\n- uwzględniłem safe areas, wbudowaną nawigację, responsive states, modal flows i ponowne łączenie;\n- przekładałem wymagania produktowe i koncepcje designu na reużywalne ekrany, stany komponentów i działające interakcje;\n- skróciłem drogę od uruchomienia Mini App do pierwszego meczu bez utraty czytelności.\n\nEkonomia i monetyzacja:\n- zaprojektowałem obieg waluty, Telegram Stars, rzadkość przedmiotów, nagrody i prowizje marketplace;\n- zdefiniowałem skrzynki, klucze, prezenty, korzyści VIP, sponsorowane zadania i płatne dobra cyfrowe;\n- zbalansowałem źródła i odpływy waluty, aby ograniczyć niekontrolowaną inflację;\n- analizowałem wpływ cen, nagród i prowizji na handel, aktywność, retencję i potencjalny przychód;\n- oparłem monetyzację na wygodzie, kolekcjonowaniu i rozszerzeniu doświadczenia zamiast bezpośredniego pay-to-win.\n\nZespół, backend i operacje:\n- dzieliłem funkcje na zadania i koordynowałem frontend, backend oraz design;\n- opisywałem stany pokoi, tury, zdarzenia meczu, reconnect, płatności, ekwipunek, handel i obsługę użytkownika;\n- zaprojektowałem panel administracyjny dla graczy, meczów, treści, ticketów, wysyłek, ankiet i metryk;\n- dodałem segmentację według VIP, aktywności, zakupów, wartości płatności i nieaktywności;\n- uwzględniłem ewidencję finansową, dane monetyzacyjne oraz historię działań administratorów.\n\nRezultatem nie jest wizualny prototyp, lecz złożony produkt gamingowy łączący strategię produktu, frontend engineering, multiplayer, ekonomię gry, prowadzenie zespołu i rozwój oparty na danych."
+      "description": "Monopoly to niezależna wieloosobowa gra ekonomiczna zbudowana jako Telegram Mini App. Projekt rozpoczął się jako moja praca dyplomowa, a następnie rozwinął się w działający produkt z 80 000 graczy, rozgrywkami online, zarządzaną ekonomią, monetyzacją, analityką, wsparciem i własnym systemem administracyjnym. Projekt jest niezależny i nie jest przedstawiany jako oficjalny produkt właściciela znaku towarowego Monopoly.\n\nMoja rola:\n- stworzyłem pierwotną koncepcję produktu i pełną ścieżkę użytkownika;\n- pełniłem role Product Lead, Team Lead i Lead Frontend Developer;\n- zaprojektowałem zasady, tryby gry, strukturę pokoi, progresję i model ekonomiczny;\n- odpowiadałem za cały frontend oraz koordynację backendu i designu;\n- tworzyłem roadmapę, priorytety, zadania techniczne, wymagania API i zakres wydań;\n- analizowałem zachowanie graczy i wykorzystywałem dane do poprawy onboardingu, retencji i monetyzacji.\n\nProdukt i rozgrywka:\n- zbudowałem wyszukiwanie gier, tworzenie pokoi, matchmaking, zaproszenia i sesje wieloosobowe;\n- wdrożyłem planszę, przebieg tur, karty graczy, wydarzenia, akcje kontekstowe i scenariusze odzyskiwania meczu;\n- stworzyłem profile, statystyki, ekwipunek, znajomych, zadania, powiadomienia i oferty wymiany;\n- opracowałem sklep, marketplace między graczami, ogłoszenia, wymiany, skrzynki, klucze i funkcje VIP;\n- zaprojektowałem onboarding i interaktywny tutorial uczący złożonych zasad bezpośrednio na planszy.\n\nFrontend i środowisko Telegram:\n- zbudowałem kompletny responsywny klient dla Telegram WebView na iOS, Androidzie i desktopie;\n- dostosowałem rozbudowane informacje gry planszowej do małych ekranów i szerokich layoutów;\n- uwzględniłem safe areas, wbudowaną nawigację, responsive states, modal flows i ponowne łączenie;\n- przekładałem wymagania produktowe i koncepcje designu na reużywalne ekrany, stany komponentów i działające interakcje;\n- skróciłem drogę od uruchomienia Mini App do pierwszego meczu bez utraty czytelności.\n\nEkonomia i monetyzacja:\n- zaprojektowałem obieg waluty, Telegram Stars, rzadkość przedmiotów, nagrody i prowizje marketplace;\n- zdefiniowałem skrzynki, klucze, prezenty, korzyści VIP, sponsorowane zadania i płatne dobra cyfrowe;\n- zbalansowałem źródła i odpływy waluty, aby ograniczyć niekontrolowaną inflację;\n- analizowałem wpływ cen, nagród i prowizji na handel, aktywność, retencję i potencjalny przychód;\n- oparłem monetyzację na wygodzie, kolekcjonowaniu i rozszerzeniu doświadczenia zamiast bezpośredniego pay-to-win.\n\nZespół, backend i operacje:\n- dzieliłem funkcje na zadania i koordynowałem frontend, backend oraz design;\n- opisywałem stany pokoi, tury, zdarzenia meczu, reconnect, płatności, ekwipunek, handel i obsługę użytkownika;\n- zaprojektowałem panel administracyjny dla graczy, meczów, treści, ticketów, wysyłek, ankiet i metryk;\n- dodałem segmentację według VIP, aktywności, zakupów, wartości płatności i nieaktywności;\n- uwzględniłem ewidencję finansową, dane monetyzacyjne oraz historię działań administratorów.\n\nRezultatem nie jest wizualny prototyp, lecz złożony produkt gamingowy łączący strategię produktu, frontend engineering, multiplayer, ekonomię gry, prowadzenie zespołu i rozwój oparty na danych."
     },
     "lavanda": {
       "description": "Lavanda to responsywna witryna e-commerce i platforma zarządzania treścią dla farmy lawendy oraz marki produktów naturalnych. Zaprojektowałem i wdrożyłem frontend w Next.js, procesy zakupowe oraz chronioną strefę administracyjną, łącząc atrakcyjną prezentację marki, edytowalne treści i bezpośrednią komunikację z klientami.\n\nWitryna i ścieżka klienta:\n- zbudowałem stronę główną wokół historii marki, produkcji lawendy, katalogu, informacji o zakupie i dostawie, wizyt na polu oraz kontaktu;\n- stworzyłem responsywny system wizualny z lawendową paletą, redakcyjną typografią i sekcjami wielokrotnego użytku dla desktopu, tabletu i urządzeń mobilnych;\n- opracowałem dynamiczny katalog z kategoriami, wyróżnionymi produktami, badges, szczegółami produktu i pustymi stanami;\n- wdrożyłem okna szczegółów produktu oraz czytelne CTA do przeglądania katalogu, składania zamówień i rezerwowania wizyt;\n- stworzyłem dostępne formularze kontaktowe, zapytań produktowych i wizyt na polu z walidacją oraz stanami ładowania, sukcesu i błędu;\n- dodałem wybór Telegram lub Viber oraz responsywne dialogi działające na mobile jako bottom sheet.\n\nKoszyk i zamówienia:\n- zbudowałem współdzielony koszyk oparty na React Context z dodawaniem, usuwaniem, czyszczeniem i zmianą ilości;\n- dodałem obliczanie liczby pozycji, ilości produktów i całkowitej wartości;\n- zapisałem koszyk w LocalStorage z odtwarzaniem po przeładowaniu strony;\n- połączyłem karty produktów, okna szczegółów i formularze zamówienia z jednym stanem koszyka;\n- wdrożyłem wysyłanie zapytań klientów i komunikację po stronie serwera przez skonfigurowany Telegram Bot API.\n\nZarządzanie treścią:\n- stworzyłem chronione logowanie i panel administratora z Supabase Authentication oraz kontrolą sesji;\n- przygotowałem edytory katalogu, kategorii, produktów, hero, about, production, field visit i kontaktów;\n- zaimplementowałem tworzenie, edycję, usuwanie, wyszukiwanie i filtrowanie produktów oraz kategorii;\n- dodałem zarządzanie oznaczeniami, wyróżnieniem produktów, obrazami i treściami sekcji;\n- wdrożyłem wykrywanie niezapisanych zmian, stan zapisu, komunikaty błędów i statystyki zawartości;\n- umożliwiłem publikowanie zapisanych zmian na stronie publicznej bez modyfikowania kodu źródłowego.\n\nSupabase i odporność danych:\n- zapisałem edytowalną treść w Supabase jako typowany, uporządkowany model JSON;\n- zaimplementowałem zdalny odczyt oraz aktualizację danych przez upsert;\n- zintegrowałem Supabase Storage z bezpiecznymi unikalnymi nazwami plików i publicznymi adresami zasobów;\n- dodałem walidację treści zdalnej przed wyświetleniem jej w witrynie;\n- przygotowałem dane początkowe i zapis w przeglądarce, dzięki czemu strona działa również przy niedostępnych usługach zewnętrznych;\n- zachowałem zgodność źródeł default, local i remote w jednym modelu treści.\n\nArchitektura i realizacja:\n- Next.js 16, React, TypeScript i App Router z trasami publicznymi, administracyjnymi i logowania;\n- typowane modele produktów, kategorii, ustawień i wszystkich edytowalnych sekcji;\n- współdzielone providers dla koszyka, treści strony i rezerwacji wizyty;\n- komponenty wielokrotnego użytku oparte na Radix UI, ikony Lucide, Tailwind CSS i style globalne;\n- responsywne siatki katalogu, cart sheets, dialogi, formularze i layouty administracyjne;\n- dostępne etykiety, komunikaty walidacji oraz spójne stany hover, focus, disabled, loading i error;\n- konfiguracja Supabase, storage i komunikacji Telegram przez zmienne środowiskowe.\n\nRezultatem jest rzeczywista strona biznesowa, która łączy prezentację marki, odkrywanie produktów, pozyskiwanie zamówień i codzienne zarządzanie treścią w jednym łatwym w utrzymaniu systemie."

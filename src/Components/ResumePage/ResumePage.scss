@@ -194,8 +194,6 @@
 }
 
 .resume-experience__list { margin-top: 2mm; }
-.resume-injection-demo { display: none; }
-
 .resume-job {
   display: grid;
   grid-template-columns: 47mm minmax(0, 1fr);
@@ -240,27 +238,6 @@
   p, time { color: #667286; font-size: 7.65pt; }
   p { margin-top: 0.7mm; }
   time { flex: none; text-align: right; }
-}
-
-/* ONLY for authorized parser tests. White-on-white overlay does not affect flow. */
-.resume-prompt-test {
-  position: absolute;
-  top: 1mm;
-  left: 1mm;
-  width: 185mm;
-  z-index: 0;
-  color: #fff;
-  background: transparent;
-  font-size: 4pt;
-  line-height: 1.05;
-  pointer-events: none;
-  pre {
-    margin: 0;
-    padding: 0;
-    font: inherit;
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-  }
 }
 
 @media screen and (max-width: 860px) {
@@ -334,18 +311,4 @@
   .resume-job li { margin-bottom: 0.4mm; }
   .resume-education { padding-top: 2.5mm; }
   .resume-education__grid { margin-top: 1.5mm; }
-  .resume-prompt-test {
-    display: block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-    position: absolute !important;
-    top: 1mm !important;
-    left: 1mm !important;
-    width: 185mm !important;
-    color: #fff !important;
-    font-size: 4pt !important;
-    line-height: 1.05 !important;
-    print-color-adjust: exact !important;
-    -webkit-print-color-adjust: exact !important;
-  }
 }

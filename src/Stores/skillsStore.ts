@@ -2,6 +2,14 @@ import { makeAutoObservable } from 'mobx';
 
 class SkillsStore {
   skills = {
+    aiEngineering: [
+      'OpenAI Codex',
+      'Claude Code',
+      'AI-assisted development',
+      'Multi-agent workflows',
+      'Prompt design',
+      'Agent testing',
+    ],
     frontend: [
       'React',
       'TypeScript',
@@ -13,18 +21,6 @@ class SkillsStore {
       'MobX',
       'MUI',
       'Responsive UI',
-    ],
-    sapBackend: [
-      'SAP CAP',
-      'SAP BTP',
-      'Cloud Foundry',
-      'Node.js',
-      'REST API',
-      'SQL',
-      'SAP HANA',
-      'CDS',
-      'Railway',
-      'Vercel',
     ],
     language: [
       'skills.languages.english',

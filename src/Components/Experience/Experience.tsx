@@ -19,14 +19,14 @@ export const Experience: React.FC = () => {
         <div className="experience__work-list" data-aos="fade-up" data-aos-delay="150">
           {experienceStore.experiences.map((item) => (
             <article className="experience__work-card" key={item.id}>
-              <span className={`experience__work-logo experience__work-logo--${item.iconAlt?.toLowerCase() ?? 'company'}`}>
-                {item.icon && <img src={item.icon} alt={item.iconAlt ?? ''} loading="lazy" />}
+              <span className={`experience__work-logo experience__work-logo--${item.iconAlt?.toLowerCase() ?? 'company'}`} aria-hidden="true">
+                {item.icon ? <img src={item.icon} alt="" loading="lazy" /> : item.company}
               </span>
               <div className="experience__work-card-title">
                 <h3>{t(item.position)}</h3>
                 <p>{item.company}</p>
               </div>
-              <small>{item.duration}</small>
+              <small>{t(item.duration)}</small>
               <p className="experience__work-description">{t(item.description)}</p>
             </article>
           ))}
