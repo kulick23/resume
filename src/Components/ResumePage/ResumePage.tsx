@@ -30,21 +30,6 @@ const skillGroups = [
     ],
   },
   {
-    title: 'SAP & Backend',
-    skills: [
-      'SAP CAP',
-      'SAP BTP',
-      'Cloud Foundry',
-      'Node.js',
-      'CDS',
-      'OData',
-      'SAPUI5 / Fiori',
-      'SAP HANA',
-      'XSUAA',
-      'REST APIs',
-    ],
-  },
-  {
     title: 'Languages',
     languages: [
       ['English', 'Upper-Intermediate'],
